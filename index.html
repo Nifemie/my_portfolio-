@@ -10,8 +10,11 @@
     <meta name="keywords" content="Flutter developer, Dart, mobile app development, Riverpod, Firebase, Lagos Nigeria">
     <meta property="og:title" content="Tosin Olowu — NACOS President, University of Ibadan | Flutter Developer">
     <meta property="og:description" content="2026/2027 NACOS President, Faculty of Computing, University of Ibadan, and Flutter developer.">
-    <meta property="og:image" content="https://tosin.me/images/my_icon.png">
     <meta property="og:url" content="https://tosin.me/">
+    <meta property="og:image" content="https://tosin.me/images/share.png">
+    <meta property="og:image:width" content="1200">
+    <meta property="og:image:height" content="630">
+    <meta name="twitter:card" content="summary_large_image">
     <link rel="canonical" href="https://tosin.me/">
 
     <!-- Structured data: tells Google who this page is about -->
@@ -22,7 +25,6 @@
         "name": "Tosin Olowu",
         "alternateName": "Tosin Samuel Olowu",
         "url": "https://tosin.me/",
-        "image": "https://tosin.me/images/my_icon.png",
         "description": "2026/2027 NACOS President, Faculty of Computing, University of Ibadan, and Flutter developer.",
         "jobTitle": ["NACOS President, University of Ibadan", "Flutter Developer"],
         "affiliation": {
@@ -59,6 +61,7 @@
         href="https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@300;400;500;600;700&family=Syne:wght@400;500;600;700;800&family=JetBrains+Mono:wght@400;500&display=swap"
         rel="stylesheet">
     <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="story.css">
 </head>
 
 <body>
@@ -78,11 +81,9 @@
             </a>
             <nav class="nav-center">
                 <a href="#home" class="nav-link" data-section="home">Home</a>
-                <a href="#about" class="nav-link" data-section="about">About</a>
+                <a href="#apps" class="nav-link" data-section="apps">Apps</a>
                 <a href="#experience" class="nav-link" data-section="experience">Experience</a>
-                <a href="#leadership" class="nav-link" data-section="leadership">Leadership</a>
                 <a href="#resume" class="nav-link" data-section="resume">Resume</a>
-                <a href="#skills" class="nav-link" data-section="skills">Apps</a>
                 <a href="#contact" class="nav-link" data-section="contact">Contact</a>
             </nav>
             <a href="#contact" class="nav-cta" id="nav-cta">
@@ -96,446 +97,95 @@
         <!-- Mobile Menu -->
         <div class="mobile-menu" id="mobile-menu">
             <a href="#home" class="mob-link">Home</a>
-            <a href="#about" class="mob-link">About</a>
+            <a href="#apps" class="mob-link">Apps</a>
             <a href="#experience" class="mob-link">Experience</a>
-            <a href="#leadership" class="mob-link">Leadership</a>
             <a href="#resume" class="mob-link">Resume</a>
-            <a href="#skills" class="mob-link">Apps</a>
-            <a href="#projects" class="mob-link">Work</a>
             <a href="#contact" class="mob-link">Contact</a>
         </div>
     </header>
 
     <!-- Hero Section -->
-    <section id="home" class="hero">
-        <canvas id="particle-canvas"></canvas>
-        <div class="hero-grid-lines"></div>
+    <section id="home" class="story">
+        <!-- Places in the story that the menu links to -->
+        <span class="stop" id="apps" style="--at: 340"></span>
+        <span class="stop" id="experience" style="--at: 1195"></span>
+        <div class="stage">
+            <h1 class="name" aria-label="Tosin Olowu">
+                <span aria-hidden="true"><b>T</b><b class="ring"></b><b>S</b><b>I</b><b>N</b></span>
+                <span aria-hidden="true"><b class="ring ring-coin"></b><b>L</b><b class="ring"></b><b>W</b><b>U</b></span>
+            </h1>
+            <p class="name-note">NACOS President, University of Ibadan. Flutter developer.</p>
 
-        <div class="hero-container">
-            <div class="hero-left">
-                <div class="hero-pill reveal-up" style="--d:0ms">
-                    <span class="pill-dot"></span>
-                    Available for Remote Roles
-                </div>
-
-                <h1 class="hero-title reveal-up" style="--d:100ms">
-                    <span class="line-wrap"><span class="line">Crafting</span></span>
-                    <span class="line-wrap"><span class="line gradient-text">Mobile Apps</span></span>
-                    <span class="line-wrap"><span class="line">That <span
-                                id="typewriter-word">Scale.</span></span></span>
-                </h1>
-
-                <p class="hero-subtitle reveal-up" style="--d:200ms">
-                    Hi, I'm <strong>Tosin</strong> — a Flutter developer from Lagos, Nigeria. I build
-                    reliable, scalable cross-platform apps for Android &amp; iOS with clean architecture
-                    and beautiful interfaces.
-                </p>
-
-                <div class="hero-actions reveal-up" style="--d:300ms">
-                    <a href="#projects" class="btn-primary-glow" id="hero-work-btn">
-                        <span>View My Work</span>
-                        <i class="ri-arrow-right-line"></i>
-                    </a>
-                    <a href="#resume" class="btn-outline-glow" id="hero-cv-btn">
-                        <i class="ri-file-download-line"></i>
-                        <span>Download CV</span>
-                    </a>
-                    <a href="#contact" class="btn-ghost-glow" id="hero-contact-btn">
-                        <span>Let's Talk</span>
-                    </a>
-                </div>
-
-                <div class="hero-stats reveal-up" style="--d:400ms">
-                    <div class="hero-stat" id="hs1">
-                        <span class="stat-value" data-count="3">0</span><span class="stat-plus">+</span>
-                        <span class="stat-name">Years Exp</span>
-                    </div>
-                    <div class="stat-divider"></div>
-                    <div class="hero-stat" id="hs2">
-                        <span class="stat-value" data-count="7">0</span><span class="stat-plus">+</span>
-                        <span class="stat-name">Apps Shipped</span>
-                    </div>
-                    <div class="stat-divider"></div>
-                    <div class="hero-stat" id="hs3">
-                        <span class="stat-value" data-count="100">0</span><span class="stat-plus">%</span>
-                        <span class="stat-name">Cross-Platform</span>
-                    </div>
-                </div>
+            <canvas class="ink" aria-hidden="true"></canvas>
+            <div class="shots" aria-hidden="true">
+                <img src="images/valarpay1.jpg" alt="">
+                <img src="images/regentmfb.png" alt="">
+                <img src="images/frameflow_mockup.jpg" alt="">
+                <img src="images/venterack_web.jpg" alt="">
+                <img src="images/brantro1.jpg" alt="">
+                <img src="images/UBI2.jpg" alt="">
+                <img src="images/tripitify_mockup.jpg" alt="">
             </div>
+            <article class="step">
+                <h2>Valarpay moves money.</h2>
+                <p>Send cash to any bank, split a bill, pay for things.</p>
+                <a href="https://play.google.com/store/apps/details?id=com.valarglobal.valarpay" target="_blank" rel="noopener noreferrer">Google Play</a>
+                <a href="https://apps.apple.com/ng/app/valarpay-local-global-bank/id6755668965" target="_blank" rel="noopener noreferrer">App Store</a>
+            </article>
+            <article class="step">
+                <h2>RegentMFB is a bank in your pocket.</h2>
+                <p>Transfers, bills, savings and cashback for Regent Microfinance Bank.</p>
+                <a href="https://play.google.com/store/apps/details?id=com.regent.regentlifestyle" target="_blank" rel="noopener noreferrer">Google Play</a>
+            </article>
+            <article class="step">
+                <h2>FrameFlow cuts the video for you.</h2>
+                <p>A Windows app that turns pictures and a voice-over into a finished video.</p>
+                <a href="https://github.com/Nifemie/FrameFlow/releases/download/v1.0.0/FrameFlow_Studio_Setup_v1.0.0.exe">Download for Windows</a>
+                <a href="https://github.com/Nifemie/FrameFlow" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </article>
+            <article class="step">
+                <h2>Venterack runs the whole shop.</h2>
+                <p>Sales, stock and staff for every branch, even without internet.</p>
+                <a href="https://drive.google.com/file/d/16_mIXw6pmlEL5V45J2rJm4ahP9D9g-DH/view?usp=sharing" target="_blank" rel="noopener noreferrer">Download APK</a>
+                <a href="https://www.ventetrack.com/" target="_blank" rel="noopener noreferrer">Website</a>
+            </article>
+            <article class="step">
+                <h2>Brantro finds a place for your ad.</h2>
+                <p>Book billboards, wall spaces and influencers from one live map.</p>
+                <a href="https://drive.google.com/file/d/1r3A0vQHUk5sJH_ZfWN6214-4hn4P0ljM/view?usp=sharing" target="_blank" rel="noopener noreferrer">Download APK</a>
+                <a href="https://brantro-frontend.vercel.app/" target="_blank" rel="noopener noreferrer">Website</a>
+            </article>
+            <article class="step">
+                <h2>UBI helps farmers get loans.</h2>
+                <p>Agents check the farm and the farmer, then the farmer can apply for a small loan.</p>
+                <a href="https://drive.google.com/file/d/1sYETvwIn5ZBNQflWHFBu2Ll4YLhOrZHe/view?usp=sharing" target="_blank" rel="noopener noreferrer">Download APK</a>
+            </article>
+            <article class="step">
+                <h2>Tripitify plans the trip.</h2>
+                <p>Flights, hotels and a day-by-day plan in one app.</p>
+                <a href="https://github.com/Nifemie" target="_blank" rel="noopener noreferrer">GitHub</a>
+            </article>
+            <article class="city city-ink">
+                <h2>Lagos</h2>
+                <p>I'm based here.</p>
+            </article>
+            <article class="city city-white">
+                <h2>Abuja</h2>
+                <p>Experience: I've built mobile apps for Syroltech, fully remote.</p>
+            </article>
+            <article class="city city-ink">
+                <h2>Ibadan</h2>
+                <p>I lead here: NACOS President, Faculty of Computing, University of Ibadan, 2026/2027.</p>
+            </article>
+            <p class="intro"><span>I build apps.</span> <span>I lead students.</span></p>
 
-            <div class="hero-right reveal-up" style="--d:150ms">
-                <div class="hero-visual" id="hero-visual">
-                    <!-- Floating Orbit Rings -->
-                    <div class="orbit orbit-1"></div>
-                    <div class="orbit orbit-2"></div>
-                    <div class="orbit orbit-3"></div>
-
-                    <!-- Center Phone -->
-                    <div class="phone-mockup">
-                        <div class="phone-frame">
-                            <div class="phone-speaker"></div>
-                            <div class="phone-camera"></div>
-                            <div class="phone-screen-area">
-                                <div class="app-topbar">
-                                    <div class="app-avatar"></div>
-                                    <div class="app-title-lines">
-                                        <div class="tl tl-a"></div>
-                                        <div class="tl tl-b"></div>
-                                    </div>
-                                    <div class="app-bell"><i class="ri-notification-3-line"></i></div>
-                                </div>
-                                <div class="app-balance-card">
-                                    <div class="balance-label">Total Balance</div>
-                                    <div class="balance-amount">&#8358;48,250.00</div>
-                                    <div class="balance-row">
-                                        <div class="bal-item">
-                                            <i class="ri-arrow-down-circle-line" style="color:#34d399"></i>
-                                            <span>Income</span>
-                                        </div>
-                                        <div class="bal-item">
-                                            <i class="ri-arrow-up-circle-line" style="color:#f87171"></i>
-                                            <span>Expense</span>
-                                        </div>
-                                    </div>
-                                </div>
-                                <div class="app-chart-area">
-                                    <div class="chart-bar" style="--h:55%;--delay:0s"></div>
-                                    <div class="chart-bar" style="--h:80%;--delay:0.1s"></div>
-                                    <div class="chart-bar" style="--h:45%;--delay:0.2s"></div>
-                                    <div class="chart-bar" style="--h:90%;--delay:0.3s"></div>
-                                    <div class="chart-bar active" style="--h:70%;--delay:0.4s"></div>
-                                    <div class="chart-bar" style="--h:60%;--delay:0.5s"></div>
-                                </div>
-                                <div class="app-actions-row">
-                                    <div class="app-action-btn">
-                                        <i class="ri-send-plane-fill"></i>
-                                        <span>Send</span>
-                                    </div>
-                                    <div class="app-action-btn">
-                                        <i class="ri-download-2-fill"></i>
-                                        <span>Receive</span>
-                                    </div>
-                                    <div class="app-action-btn">
-                                        <i class="ri-exchange-dollar-fill"></i>
-                                        <span>Swap</span>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-                    </div>
-
-                    <!-- Floating Tech Badges -->
-                    <div class="tech-badge badge-flutter" id="badge-flutter">
-                        <i class="ri-flutter-fill"></i>
-                        <span>Flutter</span>
-                    </div>
-                    <div class="tech-badge badge-firebase" id="badge-firebase">
-                        <i class="ri-firebase-fill"></i>
-                        <span>Firebase</span>
-                    </div>
-                    <div class="tech-badge badge-dart" id="badge-dart">
-                        <i class="ri-code-s-slash-line"></i>
-                        <span>Dart</span>
-                    </div>
-                    <div class="tech-badge badge-git" id="badge-git">
-                        <i class="ri-git-branch-line"></i>
-                        <span>Riverpod</span>
-                    </div>
-                </div>
-            </div>
-        </div>
-
-        <!-- Scroll Indicator -->
-        <div class="scroll-hint">
-            <div class="scroll-mouse">
-                <div class="scroll-wheel"></div>
-            </div>
-            <span>Scroll</span>
-        </div>
-    </section>
-
-    <!-- Marquee Ticker -->
-    <div class="marquee-strip" aria-hidden="true">
-        <div class="marquee-track">
-            <div class="marquee-inner">
-                <span><i class="ri-flutter-fill"></i> Flutter</span>
-                <span class="marquee-dot">·</span>
-                <span><i class="ri-code-s-slash-line"></i> Dart</span>
-                <span class="marquee-dot">·</span>
-                <span><i class="ri-firebase-fill"></i> Firebase</span>
-                <span class="marquee-dot">·</span>
-                <span><i class="ri-git-branch-line"></i> Riverpod</span>
-                <span class="marquee-dot">·</span>
-                <span><i class="ri-database-2-line"></i> SQLite</span>
-                <span class="marquee-dot">·</span>
-                <span><i class="ri-map-pin-2-line"></i> Maps API</span>
-                <span class="marquee-dot">·</span>
-                <span><i class="ri-android-fill"></i> Android</span>
-                <span class="marquee-dot">·</span>
-                <span><i class="ri-apple-fill"></i> iOS</span>
-                <span class="marquee-dot">·</span>
-                <span><i class="ri-server-line"></i> REST APIs</span>
-                <span class="marquee-dot">·</span>
-                <span><i class="ri-shield-check-line"></i> KYC</span>
-                <span class="marquee-dot">·</span>
-                <span><i class="ri-loop-right-line"></i> CI/CD</span>
-                <span class="marquee-dot">·</span>
-            </div>
-            <!-- Duplicate for seamless loop -->
-            <div class="marquee-inner" aria-hidden="true">
-                <span><i class="ri-flutter-fill"></i> Flutter</span>
-                <span class="marquee-dot">·</span>
-                <span><i class="ri-code-s-slash-line"></i> Dart</span>
-                <span class="marquee-dot">·</span>
-                <span><i class="ri-firebase-fill"></i> Firebase</span>
-                <span class="marquee-dot">·</span>
-                <span><i class="ri-git-branch-line"></i> Riverpod</span>
-                <span class="marquee-dot">·</span>
-                <span><i class="ri-database-2-line"></i> SQLite</span>
-                <span class="marquee-dot">·</span>
-                <span><i class="ri-map-pin-2-line"></i> Maps API</span>
-                <span class="marquee-dot">·</span>
-                <span><i class="ri-android-fill"></i> Android</span>
-                <span class="marquee-dot">·</span>
-                <span><i class="ri-apple-fill"></i> iOS</span>
-                <span class="marquee-dot">·</span>
-                <span><i class="ri-server-line"></i> REST APIs</span>
-                <span class="marquee-dot">·</span>
-                <span><i class="ri-shield-check-line"></i> KYC</span>
-                <span class="marquee-dot">·</span>
-                <span><i class="ri-loop-right-line"></i> CI/CD</span>
-                <span class="marquee-dot">·</span>
-            </div>
-        </div>
-    </div>
-
-    <!-- About Section -->
-    <section id="about" class="section about-section">
-        <div class="section-container">
-            <div class="about-layout">
-                <div class="about-left">
-                    <div class="section-eyebrow reveal-up">About Me</div>
-                    <h2 class="section-headline reveal-up" style="--d:80ms">
-                        Building apps that <span class="gradient-text">feel native</span>, perform fast.
-                    </h2>
-                    <p class="about-body reveal-up" style="--d:160ms">
-                        I'm a Flutter developer based in <span class="highlight">Lagos, Nigeria</span>, focused
-                        on clean architecture, smart state management, and writing code that teams actually
-                        want to maintain.
-                    </p>
-                    <p class="about-body reveal-up" style="--d:200ms">
-                        I collaborate with startup founders and engineering teams globally to deliver
-                        production-grade mobile applications on both Android and iOS — on time, every time.
-                    </p>
-
-                    <div class="about-tags reveal-up" style="--d:280ms">
-                        <div class="atag"><i class="ri-flutter-fill"></i> Flutter</div>
-                        <div class="atag"><i class="ri-code-s-slash-line"></i> Dart</div>
-                        <div class="atag"><i class="ri-firebase-fill"></i> Firebase</div>
-                        <div class="atag"><i class="ri-git-branch-line"></i> Riverpod</div>
-                        <div class="atag"><i class="ri-database-2-line"></i> SQLite</div>
-                        <div class="atag"><i class="ri-map-pin-2-line"></i> Maps API</div>
-                    </div>
-
-                    <a href="#contact" class="btn-primary-glow reveal-up"
-                        style="--d:360ms; display:inline-flex; margin-top:2rem" id="about-hire-btn">
-                        <span>Work With Me</span>
-                        <i class="ri-arrow-right-line"></i>
-                    </a>
-
-                    <!-- Process Steps -->
-                    <div class="process-strip reveal-up" style="--d:440ms">
-                        <div class="proc-step">
-                            <div class="proc-num">01</div>
-                            <div class="proc-text">
-                                <strong>Understand</strong>
-                                <span>Deep-dive into your product goals</span>
-                            </div>
-                        </div>
-                        <div class="proc-arrow"><i class="ri-arrow-right-line"></i></div>
-                        <div class="proc-step">
-                            <div class="proc-num">02</div>
-                            <div class="proc-text">
-                                <strong>Architect</strong>
-                                <span>Design clean, scalable systems</span>
-                            </div>
-                        </div>
-                        <div class="proc-arrow"><i class="ri-arrow-right-line"></i></div>
-                        <div class="proc-step">
-                            <div class="proc-num">03</div>
-                            <div class="proc-text">
-                                <strong>Ship</strong>
-                                <span>Deploy polished apps on time</span>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="about-right reveal-up" style="--d:200ms">
-                    <div class="about-card-grid">
-                        <div class="about-kpi" id="ak1">
-                            <div class="kpi-icon"><i class="ri-code-box-line"></i></div>
-                            <div class="kpi-num" data-count="3">0</div>
-                            <div class="kpi-label">Years Building</div>
-                        </div>
-                        <div class="about-kpi kpi-accent" id="ak2">
-                            <div class="kpi-icon"><i class="ri-smartphone-line"></i></div>
-                            <div class="kpi-num" data-count="7">0</div>
-                            <div class="kpi-label">Apps Shipped</div>
-                        </div>
-                        <div class="about-kpi kpi-accent2" id="ak3">
-                            <div class="kpi-icon"><i class="ri-global-line"></i></div>
-                            <div class="kpi-num">10+</div>
-                            <div class="kpi-label">Global Clients</div>
-                        </div>
-                        <div class="about-kpi" id="ak4">
-                            <div class="kpi-icon"><i class="ri-star-line"></i></div>
-                            <div class="kpi-num">100%</div>
-                            <div class="kpi-label">Cross-Platform</div>
-                        </div>
-                    </div>
-
-                    <!-- Floating code snippet -->
-                    <div class="code-snippet reveal-up" style="--d:300ms">
-                        <div class="code-bar">
-                            <span class="dot red"></span><span class="dot yellow"></span><span class="dot green"></span>
-                            <span class="code-file">main.dart</span>
-                        </div>
-                        <pre class="code-body"><code><span class="c-keyword">void</span> <span class="c-fn">main</span>() {
-  <span class="c-fn">runApp</span>(
-    <span class="c-class">ProviderScope</span>(
-      child: <span class="c-class">MyApp</span>(),
-    ),
-  );
-}</code></pre>
-                    </div>
-                </div>
-            </div>
-        </div>
-    </section>
-
-
-    <!-- Experience Section -->
-    <section id="experience" class="section experience-section">
-        <div class="section-container">
-            <div class="section-header reveal-up">
-                <div class="section-eyebrow">Work Experience</div>
-                <h2 class="section-headline">
-                    Where I've <span class="gradient-text">made an impact</span>
-                </h2>
-                <p class="section-subtext">Professional experience building real-world mobile products at scale.</p>
-            </div>
-
-            <div class="exp-card reveal-up" id="exp-syrol">
-                <div class="exp-left">
-                    <!-- Company logo + image -->
-                    <div class="exp-media">
-                        <div class="exp-logo-wrap">
-                            <img src="images/syrol_logo.jpg" alt="Syroltech logo" class="exp-logo">
-                        </div>
-                        <div class="exp-company-img-wrap">
-                            <img src="images/Syrol.jpg" alt="Syroltech office" class="exp-company-img">
-                            <div class="exp-img-overlay"></div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="exp-right">
-                    <div class="exp-header-row">
-                        <div>
-                            <div class="exp-role">Mobile Developer</div>
-                            <div class="exp-company-name">
-                                <a href="https://www.syroltech.com/" target="_blank" rel="noopener noreferrer">
-                                    Syroltech
-                                    <i class="ri-external-link-line"></i>
-                                </a>
-                            </div>
-                        </div>
-                        <div class="exp-meta">
-                            <span class="exp-badge">
-                                <i class="ri-map-pin-line"></i> Abuja, Nigeria &middot; Remote
-                            </span>
-                            <span class="exp-badge exp-badge-purple">
-                                <i class="ri-time-line"></i> Full-time
-                            </span>
-                        </div>
-                    </div>
-
-                    <p class="exp-desc">
-                        Syroltech is a cutting-edge technology company specialising in innovative software solutions,
-                        product development, and expert services — building customised digital products for various
-                        industries across Africa.
-                    </p>
-
-                    <ul class="exp-highlights">
-                        <li><i class="ri-checkbox-circle-fill"></i> Built and maintained cross-platform mobile applications using Flutter & Dart</li>
-                        <li><i class="ri-checkbox-circle-fill"></i> Collaborated with product and design teams to deliver pixel-perfect UIs</li>
-                        <li><i class="ri-checkbox-circle-fill"></i> Integrated REST APIs, Firebase, and third-party SDKs into production apps</li>
-                        <li><i class="ri-checkbox-circle-fill"></i> Implemented state management with Riverpod for scalable architecture</li>
-                        <li><i class="ri-checkbox-circle-fill"></i> Shipped multiple features on tight deadlines with zero regressions</li>
-                    </ul>
-
-                    <div class="exp-stack">
-                        <span class="ptag">Flutter</span>
-                        <span class="ptag">Dart</span>
-                        <span class="ptag">Riverpod</span>
-                        <span class="ptag">Firebase</span>
-                        <span class="ptag">REST APIs</span>
-                    </div>
-
-                    <a href="https://www.syroltech.com/" target="_blank" rel="noopener noreferrer" class="exp-link">
-                        <i class="ri-global-line"></i>
-                        <span>Visit Syroltech</span>
-                        <i class="ri-arrow-right-up-line"></i>
-                    </a>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <!-- Leadership Section -->
-    <section id="leadership" class="section leadership-section">
-        <div class="section-container">
-            <div class="section-header reveal-up">
-                <div class="section-eyebrow">Leadership</div>
-                <h2 class="section-headline">
-                    Leading beyond <span class="gradient-text">the code</span>
-                </h2>
-                <p class="section-subtext">Serving computing students at the University of Ibadan.</p>
-            </div>
-
-            <div class="exp-card reveal-up" id="lead-nacos">
-                <div class="exp-left">
-                    <div class="lead-photo-wrap">
-                        <img src="images/my_icon.png" alt="Tosin Olowu, NACOS President, University of Ibadan" class="lead-photo">
-                    </div>
-                </div>
-
-                <div class="exp-right">
-                    <div class="exp-header-row">
-                        <div>
-                            <h3 class="exp-role">NACOS President</h3>
-                            <div class="exp-company-name lead-org">Faculty of Computing, University of Ibadan</div>
-                        </div>
-                        <div class="exp-meta">
-                            <span class="exp-badge exp-badge-purple">
-                                <i class="ri-calendar-line"></i> 2026/2027
-                            </span>
-                            <span class="exp-badge">
-                                <i class="ri-map-pin-line"></i> Ibadan, Nigeria
-                            </span>
-                        </div>
-                    </div>
-
-                    <p class="exp-desc">
-                        Tosin Olowu is the 2026/2027 President of the Nigeria Association of Computing Students
-                        (NACOS), Faculty of Computing, University of Ibadan.
-                    </p>
-
-                    <a href="#contact" class="exp-link">
-                        <i class="ri-mail-line"></i>
-                        <span>Get in Touch</span>
-                    </a>
+            <img class="face" src="images/scene.svg" alt="Illustration of a phone standing between a rock with a flag and a hanging bridge, under a ring-shaped moon">
+            <div class="finish">
+                <h2>I put the O in Olowu.</h2>
+                <p>I'm Tosin. I build fintech apps people use, and I lead computing students at the University of Ibadan.</p>
+                <div class="finish-actions">
+                    <a class="btn-solid" href="#contact">Talk to me</a>
+                    <a class="btn-line" href="#resume">See my CV</a>
                 </div>
             </div>
         </div>
@@ -611,380 +261,6 @@
                     </div>
                 </div>
             </div>
-        </div>
-    </section>
-
-    <!-- App Showcase Section -->
-
-    <section id="skills" class="section showcase-section">
-        <!-- Decorative side label -->
-        <div class="showcase-side-label">APP SHOWCASE</div>
-        <div class="section-container">
-            <div class="section-header reveal-up">
-                <div class="section-eyebrow">App Deep Dive</div>
-                <h2 class="section-headline">
-                    A closer look at <span class="gradient-text">what I've built</span>
-                </h2>
-                <p class="section-subtext">Each app solves a real problem — here's the story behind the code.</p>
-            </div>
-
-            <!-- App 1: Valarpay -->
-            <div class="showcase-item reveal-up" id="showcase-1">
-                <div class="showcase-image">
-                    <div class="showcase-img-wrap valarpay-slider" id="valarpay-slider">
-                        <img src="images/valarpay2.jpg" alt="Valarpay app screenshot 1" class="slider-img slider-img-active" id="valarpay-img-0">
-                        <img src="images/valarpay1.jpg" alt="Valarpay app screenshot 2" class="slider-img" id="valarpay-img-1">
-                        <div class="showcase-img-glow" style="--glow-color: rgba(139,92,246,0.4)"></div>
-                        <!-- Slide dots -->
-                        <div class="slider-dots">
-                            <span class="slider-dot active" data-slide="0"></span>
-                            <span class="slider-dot" data-slide="1"></span>
-                        </div>
-                    </div>
-                    <div class="showcase-badge badge-purple">
-                        <i class="ri-google-play-fill"></i> Live on Play Store
-                    </div>
-                </div>
-                <div class="showcase-content">
-                    <div class="showcase-number">01</div>
-                    <span class="showcase-category">Fintech &bull; Payments</span>
-                    <h3 class="showcase-title">Valarpay</h3>
-                    <p class="showcase-desc">
-                        A secure peer-to-peer fintech application built for the African market.
-                        Users can send money instantly to any bank account, request payments,
-                        split bills, and manage wallets — all with bank-grade encryption and
-                        real-time transaction tracking.
-                    </p>
-                    <ul class="showcase-features">
-                        <li><i class="ri-checkbox-circle-fill"></i> Instant P2P transfers with zero delays</li>
-                        <li><i class="ri-checkbox-circle-fill"></i> Multi-wallet support &amp; bill payments</li>
-                        <li><i class="ri-checkbox-circle-fill"></i> Biometric authentication &amp; 2FA</li>
-                        <li><i class="ri-checkbox-circle-fill"></i> Real-time transaction notifications</li>
-                    </ul>
-                    <div class="showcase-stack">
-                        <span class="ptag">Flutter</span>
-                        <span class="ptag">Riverpod</span>
-                        <span class="ptag">REST APIs</span>
-                        <span class="ptag">Firebase</span>
-                    </div>
-                    <div class="showcase-actions">
-                        <a href="https://play.google.com/store/apps/details?id=com.valarglobal.valarpay"
-                            class="btn-primary-glow" target="_blank" rel="noopener noreferrer" id="valarpay-play-btn">
-                            <i class="ri-google-play-fill"></i>
-                            <span>Play Store</span>
-                        </a>
-                        <a href="https://apps.apple.com/ng/app/valarpay-local-global-bank/id6755668965"
-                            class="btn-outline-glow" target="_blank" rel="noopener noreferrer" id="valarpay-appstore-btn">
-                            <i class="ri-apple-fill"></i>
-                            <span>App Store</span>
-                        </a>
-                        <a href="https://github.com/Nifemie" class="btn-outline-glow" id="valarpay-github-btn" target="_blank" rel="noopener noreferrer">
-                            <i class="ri-github-fill"></i>
-                            <span>GitHub</span>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- App 2: RegentMFB (reversed) -->
-            <div class="showcase-item showcase-reverse reveal-up" id="showcase-2">
-                <div class="showcase-image">
-                    <div class="showcase-img-wrap">
-                        <img src="images/regentmfb.png" alt="RegentMFB mobile banking app showcase">
-                        <div class="showcase-img-glow" style="--glow-color: rgba(139,92,246,0.4)"></div>
-                    </div>
-                    <div class="showcase-badge badge-purple">
-                        <i class="ri-google-play-fill"></i> Live on Play Store
-                    </div>
-                </div>
-                <div class="showcase-content">
-                    <div class="showcase-number">02</div>
-                    <span class="showcase-category">Fintech &bull; Microfinance Banking</span>
-                    <h3 class="showcase-title">RegentMFB</h3>
-                    <p class="showcase-desc">
-                        A lifestyle-focused mobile banking application built for Regent Microfinance Bank.
-                        Customers can send instant transfers to Regent and other banks, pay everyday bills,
-                        grow their savings, earn cashback rewards, and upgrade account tiers — all in one
-                        secure app.
-                    </p>
-                    <ul class="showcase-features">
-                        <li><i class="ri-checkbox-circle-fill"></i> Instant intra-bank &amp; inter-bank transfers</li>
-                        <li><i class="ri-checkbox-circle-fill"></i> Airtime, data, electricity, education &amp; cable TV bills</li>
-                        <li><i class="ri-checkbox-circle-fill"></i> Dedicated savings plans &amp; cashback rewards</li>
-                        <li><i class="ri-checkbox-circle-fill"></i> Account tier upgrades &amp; card management</li>
-                    </ul>
-                    <div class="showcase-stack">
-                        <span class="ptag">Flutter</span>
-                        <span class="ptag">Riverpod</span>
-                        <span class="ptag">REST APIs</span>
-                        <span class="ptag">Firebase</span>
-                    </div>
-                    <div class="showcase-actions">
-                        <a href="https://play.google.com/store/apps/details?id=com.regent.regentlifestyle"
-                            class="btn-primary-glow" target="_blank" rel="noopener noreferrer" id="regentmfb-play-btn">
-                            <i class="ri-google-play-fill"></i>
-                            <span>Play Store</span>
-                        </a>
-                        <a href="https://regentmfb.com/" class="btn-outline-glow" id="regentmfb-web-btn"
-                            target="_blank" rel="noopener noreferrer">
-                            <i class="ri-global-line"></i>
-                            <span>Visit Website</span>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- App 3: Venterack -->
-            <div class="showcase-item reveal-up" id="showcase-3">
-                <div class="showcase-image">
-                    <div class="showcase-img-wrap">
-                        <img src="images/venterack_web.jpg" alt="Venterack dashboard screenshot">
-                        <div class="showcase-img-glow" style="--glow-color: rgba(52,211,153,0.4)"></div>
-                    </div>
-                    <div class="showcase-badge badge-green">
-                        <i class="ri-store-2-line"></i> Business Tool
-                    </div>
-                </div>
-                <div class="showcase-content">
-                    <div class="showcase-number">03</div>
-                    <span class="showcase-category">Commerce &bull; Retail Management</span>
-                    <h3 class="showcase-title">Venterack</h3>
-                    <p class="showcase-desc">
-                        An enterprise-grade store management utility designed for retail businesses
-                        operating multiple branches. Owners can create cashier accounts, monitor
-                        branch performance, track daily sales metrics, manage inventory, and
-                        generate detailed revenue reports — all from a single dashboard.
-                    </p>
-                    <ul class="showcase-features">
-                        <li><i class="ri-checkbox-circle-fill"></i> Multi-branch management &amp; analytics</li>
-                        <li><i class="ri-checkbox-circle-fill"></i> Cashier accounts with role-based access</li>
-                        <li><i class="ri-checkbox-circle-fill"></i> Offline-first with SQLite local storage</li>
-                        <li><i class="ri-checkbox-circle-fill"></i> Sales charts &amp; inventory tracking</li>
-                    </ul>
-                    <div class="showcase-stack">
-                        <span class="ptag">Flutter</span>
-                        <span class="ptag">Riverpod</span>
-                        <span class="ptag">SQLite</span>
-                        <span class="ptag">REST APIs</span>
-                    </div>
-                    <div class="showcase-actions">
-                        <a href="https://drive.google.com/file/d/16_mIXw6pmlEL5V45J2rJm4ahP9D9g-DH/view?usp=sharing" class="btn-primary-glow" id="venterack-dl-btn" target="_blank" rel="noopener noreferrer">
-                            <i class="ri-download-cloud-2-line"></i>
-                            <span>Download APK</span>
-                        </a>
-                        <a href="https://www.ventetrack.com/" class="btn-outline-glow" id="venterack-web-btn" target="_blank" rel="noopener noreferrer">
-                            <i class="ri-global-line"></i>
-                            <span>Visit Website</span>
-                        </a>
-                        <a href="https://github.com/Nifemie" class="btn-outline-glow" id="venterack-github-btn" target="_blank" rel="noopener noreferrer">
-                            <i class="ri-github-fill"></i>
-                            <span>GitHub</span>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- App 4: Brantro (reversed) -->
-            <div class="showcase-item showcase-reverse reveal-up" id="showcase-4">
-                <div class="showcase-image">
-                    <div class="showcase-img-wrap valarpay-slider" id="brantro-slider">
-                        <img src="images/brantro1.jpg" alt="Brantro app screenshot 1" class="slider-img slider-img-active" id="brantro-img-0">
-                        <img src="images/brantro2.jpg" alt="Brantro app screenshot 2" class="slider-img" id="brantro-img-1">
-                        <div class="showcase-img-glow" style="--glow-color: rgba(245,158,11,0.4)"></div>
-                        <div class="slider-dots">
-                            <span class="slider-dot active" data-slide="0"></span>
-                            <span class="slider-dot" data-slide="1"></span>
-                        </div>
-                    </div>
-                    <div class="showcase-badge badge-amber">
-                        <i class="ri-advertisement-line"></i> AdTech Platform
-                    </div>
-                </div>
-                <div class="showcase-content">
-                    <div class="showcase-number">04</div>
-                    <span class="showcase-category">AdTech &bull; Marketplace</span>
-                    <h3 class="showcase-title">Brantro</h3>
-                    <p class="showcase-desc">
-                        A first-of-its-kind advertising e-commerce marketplace that connects brands
-                        with the right audience — whether that's influencers, muralists, outdoor
-                        wall spaces, or digital billboard screens. Businesses post their ad requirements
-                        and get matched with vetted creatives and spaces on a live map.
-                    </p>
-                    <ul class="showcase-features">
-                        <li><i class="ri-checkbox-circle-fill"></i> Live map of ad spaces &amp; influencers</li>
-                        <li><i class="ri-checkbox-circle-fill"></i> In-app chat between brands &amp; creators</li>
-                        <li><i class="ri-checkbox-circle-fill"></i> Verified influencer &amp; artist profiles</li>
-                        <li><i class="ri-checkbox-circle-fill"></i> Campaign tracking &amp; booking system</li>
-                    </ul>
-                    <div class="showcase-stack">
-                        <span class="ptag">Flutter</span>
-                        <span class="ptag">Riverpod</span>
-                        <span class="ptag">Maps API</span>
-                        <span class="ptag">Firebase</span>
-                    </div>
-                    <div class="showcase-actions">
-                        <a href="https://drive.google.com/file/d/1r3A0vQHUk5sJH_ZfWN6214-4hn4P0ljM/view?usp=sharing" class="btn-primary-glow" id="brantro-dl-btn" target="_blank" rel="noopener noreferrer">
-                            <i class="ri-download-cloud-2-line"></i>
-                            <span>Download APK</span>
-                        </a>
-                        <a href="https://brantro-frontend.vercel.app/" class="btn-outline-glow" id="brantro-web-btn" target="_blank" rel="noopener noreferrer">
-                            <i class="ri-global-line"></i>
-                            <span>Visit Website</span>
-                        </a>
-                        <a href="https://github.com/Nifemie" class="btn-outline-glow" id="brantro-github-btn" target="_blank" rel="noopener noreferrer">
-                            <i class="ri-github-fill"></i>
-                            <span>GitHub</span>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- App 5: UBI -->
-            <div class="showcase-item reveal-up" id="showcase-5">
-                <div class="showcase-image">
-                    <div class="showcase-img-wrap valarpay-slider" id="ubi-slider">
-                        <img src="images/UBI2.jpg" alt="UBI app screenshot 1" class="slider-img slider-img-active" id="ubi-img-0">
-                        <img src="images/UBI1.jpg" alt="UBI app screenshot 2" class="slider-img" id="ubi-img-1">
-                        <div class="showcase-img-glow" style="--glow-color: rgba(16,185,129,0.4)"></div>
-                        <div class="slider-dots">
-                            <span class="slider-dot active" data-slide="0"></span>
-                            <span class="slider-dot" data-slide="1"></span>
-                        </div>
-                    </div>
-                    <div class="showcase-badge badge-green">
-                        <i class="ri-plant-line"></i> AgriFintech
-                    </div>
-                </div>
-                <div class="showcase-content">
-                    <div class="showcase-number">05</div>
-                    <span class="showcase-category">Fintech &bull; Agriculture</span>
-                    <h3 class="showcase-title">UBI</h3>
-                    <p class="showcase-desc">
-                        An agricultural fintech ecosystem bridging the gap between smallholder
-                        farmers and financial services. Field agents use the app to geo-verify farms
-                        and collect KYC data, enabling farmers to apply for microloans and access
-                        subsidised crop inputs through a trusted digital identity system.
-                    </p>
-                    <ul class="showcase-features">
-                        <li><i class="ri-checkbox-circle-fill"></i> KYC verification with biometrics &amp; ID scan</li>
-                        <li><i class="ri-checkbox-circle-fill"></i> GPS farm boundary mapping &amp; geo-tagging</li>
-                        <li><i class="ri-checkbox-circle-fill"></i> Microloan application &amp; status tracking</li>
-                        <li><i class="ri-checkbox-circle-fill"></i> Agent &amp; farmer dual-role system</li>
-                    </ul>
-                    <div class="showcase-stack">
-                        <span class="ptag">Flutter</span>
-                        <span class="ptag">Riverpod</span>
-                        <span class="ptag">KYC API</span>
-                        <span class="ptag">Maps API</span>
-                    </div>
-                    <div class="showcase-actions">
-                        <a href="https://drive.google.com/file/d/1sYETvwIn5ZBNQflWHFBu2Ll4YLhOrZHe/view?usp=sharing" class="btn-primary-glow" id="ubi-dl-btn" target="_blank" rel="noopener noreferrer">
-                            <i class="ri-download-cloud-2-line"></i>
-                            <span>Download APK</span>
-                        </a>
-                        <a href="https://github.com/Nifemie" class="btn-outline-glow" id="ubi-github-btn" target="_blank" rel="noopener noreferrer">
-                            <i class="ri-github-fill"></i>
-                            <span>GitHub</span>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- App 6: Tripitify (reversed) -->
-            <div class="showcase-item showcase-reverse reveal-up" id="showcase-6">
-                <div class="showcase-image">
-                    <div class="showcase-img-wrap">
-                        <img src="images/tripitify_mockup.jpg" alt="Tripitify app screenshot">
-                        <div class="showcase-img-glow" style="--glow-color: rgba(34,211,238,0.4)"></div>
-                    </div>
-                    <div class="showcase-badge badge-cyan">
-                        <i class="ri-flight-takeoff-line"></i> Travel App
-                    </div>
-                </div>
-                <div class="showcase-content">
-                    <div class="showcase-number">06</div>
-                    <span class="showcase-category">Travel &bull; Booking Platform</span>
-                    <h3 class="showcase-title">Tripitify</h3>
-                    <p class="showcase-desc">
-                        A full-featured travel planning and booking app that makes organising
-                        international trips effortless. Users can browse destinations, book flights
-                        and hotels, build custom itineraries, and optionally hire a professional
-                        trip planner from a verified marketplace to manage every detail of the journey.
-                    </p>
-                    <ul class="showcase-features">
-                        <li><i class="ri-checkbox-circle-fill"></i> Destination discovery &amp; trip builder</li>
-                        <li><i class="ri-checkbox-circle-fill"></i> Verified trip planner marketplace</li>
-                        <li><i class="ri-checkbox-circle-fill"></i> Hotel, flight &amp; activity bookings</li>
-                        <li><i class="ri-checkbox-circle-fill"></i> Real-time itinerary collaboration</li>
-                    </ul>
-                    <div class="showcase-stack">
-                        <span class="ptag">Flutter</span>
-                        <span class="ptag">Riverpod</span>
-                        <span class="ptag">Travel APIs</span>
-                        <span class="ptag">Firebase</span>
-                    </div>
-                    <div class="showcase-actions">
-                        <a href="#" class="btn-primary-glow" id="tripitify-dl-btn">
-                            <i class="ri-download-cloud-2-line"></i>
-                            <span>Download APK</span>
-                        </a>
-                        <a href="https://github.com/Nifemie" class="btn-outline-glow" id="tripitify-github-btn" target="_blank" rel="noopener noreferrer">
-                            <i class="ri-github-fill"></i>
-                            <span>GitHub</span>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
-            <!-- App 7: FrameFlow Studio -->
-            <div class="showcase-item reveal-up" id="showcase-7">
-                <div class="showcase-image">
-                    <div class="showcase-img-wrap">
-                        <img src="images/frameflow_mockup.jpg" alt="FrameFlow Studio desktop application screenshot">
-                        <div class="showcase-img-glow" style="--glow-color: rgba(59,130,246,0.45)"></div>
-                    </div>
-                    <div class="showcase-badge badge-cyan">
-                        <i class="ri-windows-fill"></i> Windows Desktop
-                    </div>
-                </div>
-                <div class="showcase-content">
-                    <div class="showcase-number">07</div>
-                    <span class="showcase-category">Desktop App &bull; Video Engine &bull; Creator Tool</span>
-                    <h3 class="showcase-title">FrameFlow Studio</h3>
-                    <p class="showcase-desc">
-                        A fast, timeline-free desktop application engineered for creators to transform
-                        still images and voice-over audio into seamlessly synced MP4 videos with zero friction.
-                        Features an automated mathematical timing engine, live hotkey cutting (<strong>M</strong> key),
-                        smart multi-aspect formatting, and high-definition local rendering powered by bundled FFmpeg.
-                    </p>
-                    <ul class="showcase-features">
-                        <li><i class="ri-checkbox-circle-fill"></i> Timeline-free auto-snapping &amp; duration calculations</li>
-                        <li><i class="ri-checkbox-circle-fill"></i> Real-time live cut stamping with audio sync (M key)</li>
-                        <li><i class="ri-checkbox-circle-fill"></i> Multi-format presets (16:9 Landscape, 9:16 Shorts/Reels, 1:1)</li>
-                        <li><i class="ri-checkbox-circle-fill"></i> 100% offline local rendering via bundled FFmpeg</li>
-                    </ul>
-                    <div class="showcase-stack">
-                        <span class="ptag">Flutter (Desktop)</span>
-                        <span class="ptag">Dart</span>
-                        <span class="ptag">FFmpeg</span>
-                        <span class="ptag">Audio Engine</span>
-                        <span class="ptag">Inno Setup</span>
-                    </div>
-                    <div class="showcase-actions">
-                        <a href="https://github.com/Nifemie/FrameFlow/releases/download/v1.0.0/FrameFlow_Studio_Setup_v1.0.0.exe"
-                            class="btn-primary-glow" id="frameflow-dl-btn" target="_blank" rel="noopener noreferrer">
-                            <i class="ri-download-cloud-2-line"></i>
-                            <span>Download Setup (.exe)</span>
-                        </a>
-                        <a href="https://github.com/Nifemie/FrameFlow" class="btn-outline-glow" id="frameflow-github-btn"
-                            target="_blank" rel="noopener noreferrer">
-                            <i class="ri-github-fill"></i>
-                            <span>GitHub</span>
-                        </a>
-                    </div>
-                </div>
-            </div>
-
         </div>
     </section>
 
@@ -1106,11 +382,9 @@
             <div class="footer-links-col">
                 <span class="footer-col-label">Navigation</span>
                 <a href="#home" class="footer-link">Home</a>
-                <a href="#about" class="footer-link">About</a>
                 <a href="#experience" class="footer-link">Experience</a>
-                <a href="#leadership" class="footer-link">Leadership</a>
                 <a href="#resume" class="footer-link">Download CV</a>
-                <a href="#skills" class="footer-link">Apps</a>
+                <a href="#apps" class="footer-link">Apps</a>
                 <a href="#contact" class="footer-link">Contact</a>
             </div>
             <div class="footer-links-col">
@@ -1133,6 +407,7 @@
     <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
 
     <script src="script.js"></script>
+    <script src="story.js"></script>
 </body>
 
 </html>

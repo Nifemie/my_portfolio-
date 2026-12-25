@@ -1,0 +1,401 @@
+/* The scroll story at the top of the page, and the site colours.
+   Loaded after style.css. */
+:root {
+    --bg: #ffffff;
+    --bg-2: #ffffff;
+    --bg-card: rgba(21, 18, 15, 0.03);
+    --bg-card-h: rgba(21, 18, 15, 0.06);
+    --text-1: #15120f;
+    --text-2: #544c46;
+    --text-3: #6d645d;
+    --border: rgba(21, 18, 15, 0.14);
+    --primary: #ffa56b;
+    --primary-hover: #ffb585;
+    --primary-light: #a8480f; /* the orange, dark enough for small text on white */
+    --primary-dim: rgba(255, 165, 107, 0.1);
+    --orange: #ffa56b;
+    --ink: #15120f;
+    --edge: clamp(1.25rem, 4.5vw, 4rem);
+}
+
+body {
+    overflow-x: clip; /* "hidden" would stop the stage from pinning */
+}
+
+.btn-primary-glow,
+.btn-primary-glow:hover,
+.nav-cta,
+.nav-cta:hover {
+    color: var(--ink);
+    box-shadow: none;
+}
+
+/* ===== Stage ===== */
+.stop {
+    position: absolute;
+    top: calc(var(--at) * 1vh);
+    top: calc(var(--at) * 1svh);
+}
+
+.story {
+    position: relative;
+}
+
+.js-story .story {
+    height: 1595vh;
+    height: 1595svh;
+}
+
+.stage {
+    position: relative;
+    background: var(--ink);
+    overflow: hidden;
+}
+
+.js-story .stage {
+    position: sticky;
+    top: 0;
+    height: 100vh;
+    height: 100svh;
+}
+
+.js-story .stage > * {
+    position: absolute;
+}
+
+.stage h2,
+.name,
+.intro {
+    font-family: var(--font-head);
+    font-weight: 800;
+    letter-spacing: -0.03em;
+}
+
+/* Name */
+.js-story .name {
+    inset: 0;
+}
+
+.name {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    gap: 0.16em;
+    font-size: 15vw;
+    line-height: 0.8;
+    letter-spacing: 0;
+    color: #fff;
+}
+
+.name span {
+    display: flex;
+    align-items: center;
+    gap: 0.05em;
+}
+
+.name b {
+    display: block;
+    font-weight: inherit;
+}
+
+.name .ring {
+    flex: none;
+    width: 0.74em;
+    height: 0.74em;
+    border: 0.17em solid currentColor;
+    border-radius: 50%;
+}
+
+.name .ring-coin {
+    border-color: var(--primary);
+}
+
+.js-story .ring-coin {
+    visibility: hidden; /* drawn on the canvas instead */
+}
+
+.name-note {
+    inset: auto var(--edge) 7vh;
+    text-align: center;
+    font-size: clamp(1.05rem, 1.8vw, 1.4rem);
+    color: #fff;
+}
+
+/* Opening words */
+.js-story .intro {
+    inset: 0;
+    display: flex;
+    flex-direction: column;
+    justify-content: flex-end;
+    padding: 0 var(--edge) 9vh;
+    pointer-events: none;
+}
+
+.intro {
+    font-size: clamp(2.5rem, 7.8vw, 9rem);
+    line-height: 0.98;
+    color: var(--ink);
+}
+
+/* Apps */
+.js-story .shots {
+    inset: 0;
+    pointer-events: none;
+}
+
+.js-story .shots img {
+    position: absolute;
+    top: 0;
+    left: 0;
+    border-radius: 28px;
+    object-fit: cover;
+    will-change: transform;
+}
+
+.step {
+    color: #d9d2cb;
+}
+
+.js-story .step {
+    left: var(--edge);
+    top: 50%;
+    width: 38vw;
+    max-width: 34rem;
+}
+
+.step h2 {
+    font-size: clamp(1.8rem, 4vw, 3.6rem);
+    line-height: 1.02;
+    color: #fff;
+    text-wrap: balance;
+}
+
+.step p {
+    margin: 1.25rem 0 1rem;
+    max-width: 34ch;
+    font-size: clamp(1rem, 1.4vw, 1.25rem);
+    line-height: 1.5;
+}
+
+.step a {
+    margin-right: 1.25rem;
+    color: #ffb585;
+    text-decoration: underline;
+    text-underline-offset: 0.25em;
+}
+
+/* Cities, seen through each O */
+.city {
+    color: var(--ink);
+}
+
+.city-white {
+    color: #fff;
+}
+
+.city h2 {
+    font-size: clamp(3.2rem, 9vw, 9rem);
+    line-height: 0.9;
+}
+
+.city p {
+    margin-top: 1rem;
+    max-width: 24ch;
+    font-size: clamp(1.15rem, 1.9vw, 1.7rem);
+    line-height: 1.3;
+}
+
+.js-story .city {
+    left: var(--edge);
+    top: 17vh;
+}
+
+.js-story .ink {
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    pointer-events: none;
+}
+
+/* Finish */
+.face {
+    width: 280px;
+    aspect-ratio: 1;
+    border-radius: 50%;
+    object-fit: cover;
+}
+
+.js-story .face {
+    opacity: 0; /* the canvas draws it, this keeps the description */
+}
+
+.finish {
+    padding: 2rem var(--edge);
+    background: #fff;
+    color: var(--ink);
+}
+
+.js-story .finish {
+    left: var(--edge);
+    top: 50%;
+    width: 44vw;
+    max-width: 40rem;
+    padding: 0;
+    background: none;
+}
+
+.finish h2 {
+    font-size: clamp(2.2rem, 5.2vw, 5rem);
+    line-height: 0.98;
+    text-wrap: balance;
+}
+
+.finish p {
+    margin: 1.5rem 0 2rem;
+    max-width: 36ch;
+    font-size: clamp(1.05rem, 1.5vw, 1.3rem);
+    line-height: 1.5;
+}
+
+.finish-actions {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.75rem;
+}
+
+.btn-solid,
+.btn-line {
+    padding: 0.85rem 1.6rem;
+    border: 2px solid var(--ink);
+    border-radius: 999px;
+    font-weight: 600;
+    transition: background 0.2s, color 0.2s;
+}
+
+.btn-solid,
+.btn-line:hover {
+    background: var(--ink);
+    color: #fff;
+}
+
+.btn-solid:hover {
+    background: transparent;
+    color: var(--ink);
+}
+
+.stage a:focus-visible {
+    outline: 3px solid currentColor;
+    outline-offset: 4px;
+}
+
+/* Menu over the story: no bar, and a colour that suits the scene */
+[data-tone] .navbar,
+[data-tone] .navbar.scrolled {
+    background: none;
+    border-color: transparent;
+    box-shadow: none;
+    backdrop-filter: none;
+    -webkit-backdrop-filter: none;
+}
+
+[data-tone] .logo,
+[data-tone] .logo span,
+[data-tone] .nav-link,
+[data-tone] .nav-link.active {
+    color: var(--tone);
+}
+
+[data-tone] .nav-link::after,
+[data-tone] .hamburger span {
+    background: var(--tone);
+}
+
+[data-tone="dark"] {
+    --tone: #ffffff;
+}
+
+[data-tone="light"] {
+    --tone: #15120f;
+}
+
+[data-tone="light"] .nav-cta {
+    background: var(--tone);
+    border-color: var(--tone);
+    color: #fff;
+}
+
+[data-tone] #back-to-top {
+    display: none;
+}
+
+@media (max-width: 768px) {
+    .nav-inner {
+        padding: 0 1.25rem;
+    }
+}
+
+/* Keep Hire Me fully visible on tablets */
+@media (min-width: 769px) and (max-width: 1000px) {
+    .nav-inner {
+        gap: 1rem;
+        padding: 0 1.25rem;
+    }
+
+    .nav-center {
+        gap: 0.65rem;
+    }
+}
+
+/* Upright screens: words on top, pictures below */
+@media (max-width: 760px), (max-aspect-ratio: 9/10) {
+    .js-story .step {
+        top: 88px;
+        width: auto;
+        right: var(--edge);
+    }
+
+    .step p {
+        margin: 0.6rem 0 0.5rem;
+    }
+
+    .js-story .finish {
+        top: auto;
+        bottom: 6vh;
+        width: auto;
+        right: var(--edge);
+    }
+
+    .finish p {
+        margin: 1rem 0 1.25rem;
+    }
+
+    .js-story .city {
+        top: 92px;
+        right: var(--edge);
+    }
+
+    .city p {
+        max-width: 32ch;
+    }
+}
+
+/* The grain layer muddies the flat colours */
+.noise-overlay {
+    display: none;
+}
+
+/* Room for the back-to-top button beside the last line */
+.footer {
+    padding-bottom: 5rem;
+}
+
+/* Mouse pointer follows the scene, so it shows on light and dark */
+.cursor-ring,
+.cursor-ring.hovering {
+    border-color: var(--tone, var(--ink));
+}
+
+.cursor-dot {
+    background: var(--tone, var(--ink));
+}

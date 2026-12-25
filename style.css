@@ -5,8 +5,8 @@
     /* Defined 3-4 Color System (Solid Colors - No AI Gradients) */
     --bg: #090a0f;                      /* 1. Deep Black / Charcoal */
     --bg-2: #0f1118;
-    --bg-card: rgba(255, 255, 255, 0.035);
-    --bg-card-h: rgba(255, 255, 255, 0.06);
+    --bg-card: rgba(21, 18, 15, 0.035);
+    --bg-card-h: rgba(21, 18, 15, 0.06);
 
     --text-1: #ffffff;                  /* 2. Crisp White */
     --text-2: #94a3b8;                  /* Slate Gray */
@@ -15,10 +15,10 @@
     --primary: #2563eb;                 /* 3. Solid Royal Blue Primary */
     --primary-hover: #1d4ed8;
     --primary-light: #3b82f6;
-    --primary-dim: rgba(37, 99, 235, 0.12);
+    --primary-dim: rgba(255, 165, 107, 0.12);
 
-    --border: rgba(255, 255, 255, 0.08); /* 4. Subtle Clean Border */
-    --border-glow: rgba(37, 99, 235, 0.35);
+    --border: rgba(21, 18, 15, 0.08); /* 4. Subtle Clean Border */
+    --border-glow: rgba(255, 165, 107, 0.35);
 
     /* Mapped to clean solid system - no gradients */
     --purple: var(--primary);
@@ -108,7 +108,7 @@ button {
 .cursor-ring {
     width: 32px;
     height: 32px;
-    border: 1.5px solid rgba(167, 139, 250, 0.5);
+    border: 1.5px solid rgba(21, 18, 15, 0.45);
     border-radius: 50%;
     position: fixed;
     top: 0;
@@ -123,7 +123,7 @@ button {
     width: 48px;
     height: 48px;
     border-color: var(--purple);
-    background: rgba(139, 92, 246, 0.08);
+    background: rgba(255, 165, 107, 0.08);
 }
 
 /* ===== REVEAL ANIMATION ===== */
@@ -280,7 +280,7 @@ button {
 }
 
 .navbar.scrolled {
-    background: rgba(7, 8, 15, 0.85);
+    background: rgba(255, 255, 255, 0.9);
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
     box-shadow: 0 1px 0 var(--border);
@@ -361,7 +361,7 @@ button {
     border-radius: 8px;
     font-size: 0.88rem;
     font-weight: 600;
-    color: white;
+    color: #15120f;
     transition: opacity 0.25s, transform 0.25s var(--ease-spring);
     flex-shrink: 0;
 }
@@ -406,7 +406,7 @@ button {
     display: none;
     flex-direction: column;
     gap: 0;
-    background: rgba(7, 8, 15, 0.96);
+    background: rgba(255, 255, 255, 0.98);
     backdrop-filter: blur(20px);
     border-bottom: 1px solid var(--border);
     overflow: hidden;
@@ -429,7 +429,7 @@ button {
 
 .mob-link:hover {
     color: var(--text-1);
-    background: rgba(255, 255, 255, 0.03);
+    background: rgba(21, 18, 15, 0.03);
 }
 
 /* ===== BUTTONS (SOLID COLORS - NO GRADIENT) ===== */
@@ -443,18 +443,18 @@ button {
     border-radius: 10px;
     font-size: 0.95rem;
     font-weight: 600;
-    color: #ffffff;
+    color: #15120f;
     position: relative;
     overflow: hidden;
     transition: background 0.2s ease, border-color 0.2s ease, transform 0.2s ease, box-shadow 0.2s ease;
-    box-shadow: 0 4px 14px rgba(37, 99, 235, 0.25);
+    box-shadow: 0 4px 14px rgba(255, 165, 107, 0.25);
 }
 
 .btn-primary-glow:hover {
     background: var(--primary-hover);
     border-color: var(--primary-hover);
     transform: translateY(-2px);
-    box-shadow: 0 8px 24px rgba(37, 99, 235, 0.38);
+    box-shadow: 0 8px 24px rgba(255, 165, 107, 0.38);
 }
 
 .btn-outline-glow {
@@ -463,18 +463,18 @@ button {
     gap: 8px;
     padding: 0.8rem 1.75rem;
     background: transparent;
-    border: 1.5px solid rgba(255, 255, 255, 0.16);
+    border: 1.5px solid rgba(21, 18, 15, 0.16);
     border-radius: 10px;
     font-size: 0.95rem;
     font-weight: 600;
-    color: #ffffff;
+    color: #15120f;
     transition: border-color 0.25s, background 0.25s, transform 0.25s ease;
 }
 
 .btn-outline-glow:hover {
     border-color: var(--primary-light);
     background: var(--primary-dim);
-    color: #ffffff;
+    color: #15120f;
     transform: translateY(-2px);
 }
 
@@ -483,7 +483,7 @@ button {
     align-items: center;
     gap: 8px;
     padding: 0.8rem 1.6rem;
-    background: rgba(255, 255, 255, 0.04);
+    background: rgba(21, 18, 15, 0.04);
     border: 1.5px solid var(--border);
     border-radius: 10px;
     font-size: 0.95rem;
@@ -493,8 +493,8 @@ button {
 }
 
 .btn-ghost-glow:hover {
-    border-color: rgba(255, 255, 255, 0.25);
-    background: rgba(255, 255, 255, 0.08);
+    border-color: rgba(21, 18, 15, 0.25);
+    background: rgba(21, 18, 15, 0.08);
     color: var(--text-1);
     transform: translateY(-2px);
 }
@@ -523,8 +523,8 @@ button {
     z-index: 0;
     pointer-events: none;
     background-image:
-        linear-gradient(rgba(255, 255, 255, 0.025) 1px, transparent 1px),
-        linear-gradient(90deg, rgba(255, 255, 255, 0.025) 1px, transparent 1px);
+        linear-gradient(rgba(21, 18, 15, 0.025) 1px, transparent 1px),
+        linear-gradient(90deg, rgba(21, 18, 15, 0.025) 1px, transparent 1px);
     background-size: 60px 60px;
     mask-image: radial-gradient(ellipse 80% 80% at 50% 50%, black 40%, transparent 100%);
 }
@@ -548,8 +548,8 @@ button {
     align-items: center;
     gap: 8px;
     padding: 0.4rem 1rem;
-    background: rgba(139, 92, 246, 0.12);
-    border: 1px solid rgba(139, 92, 246, 0.3);
+    background: rgba(255, 165, 107, 0.12);
+    border: 1px solid rgba(255, 165, 107, 0.3);
     border-radius: 999px;
     font-size: 0.82rem;
     font-weight: 600;
@@ -669,8 +669,8 @@ button {
 .orbit-1 {
     width: 320px;
     height: 320px;
-    border-top-color: rgba(37, 99, 235, 0.25);
-    border-right-color: rgba(37, 99, 235, 0.1);
+    border-top-color: rgba(255, 165, 107, 0.25);
+    border-right-color: rgba(255, 165, 107, 0.1);
     margin: -160px 0 0 -160px;
     animation: spin-orbit 12s linear infinite;
 }
@@ -678,8 +678,8 @@ button {
 .orbit-2 {
     width: 420px;
     height: 420px;
-    border-bottom-color: rgba(255, 255, 255, 0.08);
-    border-left-color: rgba(255, 255, 255, 0.04);
+    border-bottom-color: rgba(21, 18, 15, 0.08);
+    border-left-color: rgba(21, 18, 15, 0.04);
     margin: -210px 0 0 -210px;
     animation: spin-orbit 20s linear infinite reverse;
 }
@@ -687,7 +687,7 @@ button {
 .orbit-3 {
     width: 200px;
     height: 200px;
-    border-top-color: rgba(37, 99, 235, 0.2);
+    border-top-color: rgba(255, 165, 107, 0.2);
     margin: -100px 0 0 -100px;
     animation: spin-orbit 8s linear infinite;
 }
@@ -705,11 +705,11 @@ button {
     width: 175px;
     background: #11131c;
     border-radius: 36px;
-    border: 1.5px solid rgba(255, 255, 255, 0.12);
+    border: 1.5px solid rgba(21, 18, 15, 0.12);
     box-shadow:
-        0 30px 60px rgba(0, 0, 0, 0.5),
-        0 0 0 1px rgba(255, 255, 255, 0.04),
-        inset 0 1px 0 rgba(255, 255, 255, 0.08);
+        0 30px 60px rgba(21, 18, 15, 0.12),
+        0 0 0 1px rgba(21, 18, 15, 0.04),
+        inset 0 1px 0 rgba(21, 18, 15, 0.08);
     padding: 14px 10px;
     position: relative;
     overflow: hidden;
@@ -718,7 +718,7 @@ button {
 .phone-speaker {
     width: 48px;
     height: 5px;
-    background: rgba(255, 255, 255, 0.12);
+    background: rgba(21, 18, 15, 0.12);
     border-radius: 999px;
     margin: 0 auto 10px;
 }
@@ -730,8 +730,8 @@ button {
     width: 8px;
     height: 8px;
     border-radius: 50%;
-    background: rgba(255, 255, 255, 0.2);
-    box-shadow: 0 0 0 2px rgba(255, 255, 255, 0.08);
+    background: rgba(21, 18, 15, 0.2);
+    box-shadow: 0 0 0 2px rgba(21, 18, 15, 0.08);
 }
 
 .phone-screen-area {
@@ -770,7 +770,7 @@ button {
 .tl {
     height: 5px;
     border-radius: 999px;
-    background: rgba(255, 255, 255, 0.12);
+    background: rgba(21, 18, 15, 0.12);
 }
 
 .tl-a {
@@ -795,7 +795,7 @@ button {
 
 .balance-label {
     font-size: 0.55rem;
-    color: rgba(255, 255, 255, 0.7);
+    color: rgba(21, 18, 15, 0.7);
     margin-bottom: 3px;
 }
 
@@ -803,7 +803,7 @@ button {
     font-family: var(--font-head);
     font-size: 0.92rem;
     font-weight: 700;
-    color: white;
+    color: #15120f;
     margin-bottom: 6px;
     white-space: nowrap;
     overflow: hidden;
@@ -820,7 +820,7 @@ button {
     align-items: center;
     gap: 3px;
     font-size: 0.52rem;
-    color: rgba(255, 255, 255, 0.8);
+    color: rgba(21, 18, 15, 0.8);
 }
 
 .bal-item i {
@@ -838,7 +838,7 @@ button {
 .chart-bar {
     flex: 1;
     border-radius: 4px 4px 2px 2px;
-    background: rgba(255, 255, 255, 0.08);
+    background: rgba(21, 18, 15, 0.08);
     height: var(--h);
     animation: bar-rise 1s var(--delay) var(--ease-out) both;
     transition: background 0.3s;
@@ -846,7 +846,7 @@ button {
 
 .chart-bar.active {
     background: var(--primary);
-    box-shadow: 0 0 10px rgba(37, 99, 235, 0.4);
+    box-shadow: 0 0 10px rgba(255, 165, 107, 0.4);
 }
 
 .app-actions-row {
@@ -864,7 +864,7 @@ button {
 .app-action-btn i {
     width: 32px;
     height: 32px;
-    background: rgba(37, 99, 235, 0.15);
+    background: rgba(255, 165, 107, 0.15);
     border-radius: 50%;
     display: flex;
     align-items: center;
@@ -893,7 +893,7 @@ button {
     font-size: 0.75rem;
     font-weight: 600;
     color: var(--text-1);
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 8px 24px rgba(21, 18, 15, 0.07);
     white-space: nowrap;
 }
 
@@ -957,7 +957,7 @@ button {
 .scroll-mouse {
     width: 22px;
     height: 36px;
-    border: 1.5px solid rgba(255, 255, 255, 0.2);
+    border: 1.5px solid rgba(21, 18, 15, 0.2);
     border-radius: 999px;
     display: flex;
     justify-content: center;
@@ -1042,7 +1042,7 @@ button {
     padding: 0.85rem 0;
     position: relative;
     z-index: 2;
-    box-shadow: 0 -1px 20px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 -1px 20px rgba(21, 18, 15, 0.07);
 }
 
 .marquee-strip::before,
@@ -1139,8 +1139,8 @@ button {
 }
 
 .exp-card:hover {
-    border-color: rgba(37, 99, 235, 0.4);
-    box-shadow: 0 20px 60px rgba(0, 0, 0, 0.35);
+    border-color: rgba(255, 165, 107, 0.4);
+    box-shadow: 0 20px 60px rgba(21, 18, 15, 0.09);
 }
 
 /* Left column — media */
@@ -1158,7 +1158,7 @@ button {
     align-items: center;
     justify-content: center;
     width: fit-content;
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 4px 20px rgba(21, 18, 15, 0.07);
 }
 
 .exp-logo {
@@ -1253,15 +1253,15 @@ button {
     border-radius: 999px;
     font-size: 0.78rem;
     font-weight: 500;
-    background: rgba(255, 255, 255, 0.05);
+    background: rgba(21, 18, 15, 0.05);
     border: 1px solid var(--border);
     color: var(--text-2);
     white-space: nowrap;
 }
 
 .exp-badge-purple {
-    background: rgba(139, 92, 246, 0.1);
-    border-color: rgba(139, 92, 246, 0.3);
+    background: rgba(255, 165, 107, 0.1);
+    border-color: rgba(255, 165, 107, 0.3);
     color: var(--purple-2);
 }
 
@@ -1269,7 +1269,7 @@ button {
     font-size: 0.95rem;
     color: var(--text-2);
     line-height: 1.8;
-    border-left: 2px solid rgba(139, 92, 246, 0.3);
+    border-left: 2px solid rgba(255, 165, 107, 0.3);
     padding-left: 1rem;
 }
 
@@ -1307,7 +1307,7 @@ button {
     align-items: center;
     gap: 6px;
     padding: 0.65rem 1.4rem;
-    border: 1.5px solid rgba(139, 92, 246, 0.35);
+    border: 1.5px solid rgba(255, 165, 107, 0.35);
     border-radius: 10px;
     font-size: 0.88rem;
     font-weight: 600;
@@ -1317,7 +1317,7 @@ button {
 }
 
 .exp-link:hover {
-    background: rgba(139, 92, 246, 0.1);
+    background: rgba(255, 165, 107, 0.1);
     border-color: var(--purple);
     transform: translateY(-2px);
 }
@@ -1404,8 +1404,8 @@ button {
     align-items: center;
     gap: 6px;
     padding: 0.4rem 1rem;
-    background: rgba(139, 92, 246, 0.1);
-    border: 1px solid rgba(139, 92, 246, 0.25);
+    background: rgba(255, 165, 107, 0.1);
+    border: 1px solid rgba(255, 165, 107, 0.25);
     border-radius: 8px;
     font-size: 0.85rem;
     font-weight: 500;
@@ -1414,7 +1414,7 @@ button {
 }
 
 .atag:hover {
-    background: rgba(139, 92, 246, 0.18);
+    background: rgba(255, 165, 107, 0.18);
     transform: translateY(-2px);
 }
 
@@ -1424,8 +1424,8 @@ button {
     align-items: center;
     gap: 0.75rem;
     padding: 1.25rem 1.5rem;
-    background: rgba(139, 92, 246, 0.06);
-    border: 1px solid rgba(139, 92, 246, 0.18);
+    background: rgba(255, 165, 107, 0.06);
+    border: 1px solid rgba(255, 165, 107, 0.18);
     border-radius: 14px;
     margin-top: 2.25rem;
     flex-wrap: wrap;
@@ -1466,7 +1466,7 @@ button {
 }
 
 .proc-arrow {
-    color: rgba(139, 92, 246, 0.4);
+    color: rgba(255, 165, 107, 0.4);
     font-size: 1rem;
     flex-shrink: 0;
 }
@@ -1480,7 +1480,7 @@ button {
     font-family: var(--font-mono);
     font-size: 0.68rem;
     font-weight: 600;
-    color: rgba(139, 92, 246, 0.25);
+    color: rgba(255, 165, 107, 0.25);
     letter-spacing: 0.2em;
     white-space: nowrap;
     pointer-events: none;
@@ -1519,7 +1519,7 @@ button {
 
 .about-kpi:hover {
     transform: translateY(-4px);
-    border-color: rgba(37, 99, 235, 0.4);
+    border-color: rgba(255, 165, 107, 0.4);
 }
 
 .kpi-icon {
@@ -1557,7 +1557,7 @@ button {
     gap: 6px;
     padding: 10px 14px;
     border-bottom: 1px solid var(--border);
-    background: rgba(255, 255, 255, 0.02);
+    background: rgba(21, 18, 15, 0.02);
 }
 
 .dot {
@@ -1631,14 +1631,14 @@ button {
 }
 
 .pf-btn:hover {
-    border-color: rgba(139, 92, 246, 0.4);
+    border-color: rgba(255, 165, 107, 0.4);
     color: var(--text-1);
 }
 
 .pf-btn.active {
     background: var(--grad);
     border-color: transparent;
-    color: white;
+    color: #15120f;
 }
 
 /* Rail */
@@ -1679,7 +1679,7 @@ button {
 }
 
 .proj-card:hover {
-    border-color: rgba(37, 99, 235, 0.4);
+    border-color: rgba(255, 165, 107, 0.4);
     transform: translateY(-4px);
 }
 
@@ -1698,7 +1698,7 @@ button {
 .card-amber:hover,
 .card-purple:hover,
 .card-teal:hover {
-    border-color: rgba(37, 99, 235, 0.4);
+    border-color: rgba(255, 165, 107, 0.4);
 }
 
 .proj-number {
@@ -1714,7 +1714,7 @@ button {
     border-radius: 16px;
     overflow: hidden;
     border: 1px solid var(--border);
-    background: rgba(255, 255, 255, 0.04);
+    background: rgba(21, 18, 15, 0.04);
 }
 
 .proj-logo-wrap img {
@@ -1752,7 +1752,7 @@ button {
     font-size: 0.72rem;
     font-weight: 500;
     padding: 0.25rem 0.65rem;
-    background: rgba(255, 255, 255, 0.06);
+    background: rgba(21, 18, 15, 0.06);
     border: 1px solid var(--border);
     border-radius: 999px;
     color: var(--text-2);
@@ -1770,7 +1770,7 @@ button {
     display: flex;
     align-items: center;
     justify-content: center;
-    background: rgba(255, 255, 255, 0.04);
+    background: rgba(21, 18, 15, 0.04);
     border: 1px solid var(--border);
     border-radius: 8px;
     color: var(--text-2);
@@ -1779,7 +1779,7 @@ button {
 }
 
 .proj-link:hover {
-    background: rgba(139, 92, 246, 0.15);
+    background: rgba(255, 165, 107, 0.15);
     border-color: var(--purple);
     color: var(--purple-2);
 }
@@ -1836,7 +1836,7 @@ button {
 }
 
 .rail-btn:hover {
-    background: rgba(139, 92, 246, 0.15);
+    background: rgba(255, 165, 107, 0.15);
     border-color: var(--purple);
     color: var(--purple-2);
 }
@@ -1901,7 +1901,7 @@ button {
     border-radius: 20px;
     overflow: hidden;
     border: 1px solid var(--border);
-    box-shadow: 0 40px 80px rgba(0, 0, 0, 0.4);
+    box-shadow: 0 40px 80px rgba(21, 18, 15, 0.10);
     transition: transform 0.5s var(--ease-spring);
     max-width: 380px;
     width: 100%;
@@ -1923,7 +1923,7 @@ button {
     inset: -1px;
     border-radius: 20px;
     background: transparent;
-    box-shadow: 0 0 60px var(--glow-color, rgba(139, 92, 246, 0.3));
+    box-shadow: 0 0 60px var(--glow-color, rgba(255, 165, 107, 0.3));
     pointer-events: none;
     z-index: -1;
 }
@@ -1937,7 +1937,7 @@ button {
     border-radius: 999px;
     font-size: 0.78rem;
     font-weight: 600;
-    background: rgba(255, 255, 255, 0.04);
+    background: rgba(21, 18, 15, 0.04);
     border: 1px solid var(--border);
     color: var(--text-1);
 }
@@ -1950,9 +1950,9 @@ button {
 .badge-green,
 .badge-amber,
 .badge-cyan {
-    background: rgba(37, 99, 235, 0.1);
-    border-color: rgba(37, 99, 235, 0.3);
-    color: #ffffff;
+    background: rgba(255, 165, 107, 0.1);
+    border-color: rgba(255, 165, 107, 0.3);
+    color: #15120f;
 }
 
 /* Content side */
@@ -2036,7 +2036,7 @@ button {
 .btn-cyan {
     background: var(--primary) !important;
     border-color: var(--primary) !important;
-    color: #ffffff !important;
+    color: #15120f !important;
 }
 
 .btn-green:hover,
@@ -2122,12 +2122,12 @@ button {
     background: var(--grad);
     border: none;
     border-radius: 12px;
-    color: white;
+    color: #15120f;
     font-size: 1.1rem;
     display: flex;
     align-items: center;
     justify-content: center;
-    box-shadow: 0 8px 24px rgba(139, 92, 246, 0.4);
+    box-shadow: 0 8px 24px rgba(255, 165, 107, 0.4);
     cursor: pointer;
     opacity: 0;
     transform: translateY(16px);
@@ -2143,7 +2143,7 @@ button {
 
 #back-to-top:hover {
     transform: translateY(-3px);
-    box-shadow: 0 12px 32px rgba(139, 92, 246, 0.55);
+    box-shadow: 0 12px 32px rgba(255, 165, 107, 0.55);
 }
 
 
@@ -2177,14 +2177,14 @@ button {
 }
 
 .contact-row:hover {
-    border-color: rgba(139, 92, 246, 0.35);
+    border-color: rgba(255, 165, 107, 0.35);
     background: var(--bg-card-h);
 }
 
 .contact-icon {
     width: 40px;
     height: 40px;
-    background: rgba(139, 92, 246, 0.12);
+    background: rgba(255, 165, 107, 0.12);
     border-radius: 10px;
     display: flex;
     align-items: center;
@@ -2245,7 +2245,7 @@ button {
 }
 
 .soc-btn:hover {
-    background: rgba(139, 92, 246, 0.15);
+    background: rgba(255, 165, 107, 0.15);
     border-color: var(--purple);
     color: var(--purple-2);
     transform: translateY(-3px);
@@ -2276,7 +2276,7 @@ button {
 }
 
 .form-control {
-    background: rgba(255, 255, 255, 0.04);
+    background: rgba(21, 18, 15, 0.04);
     border: 1px solid var(--border);
     border-radius: 10px;
     padding: 0.75rem 1rem;
@@ -2294,8 +2294,8 @@ button {
 }
 
 .form-control:focus {
-    border-color: rgba(139, 92, 246, 0.5);
-    background: rgba(139, 92, 246, 0.06);
+    border-color: rgba(255, 165, 107, 0.5);
+    background: rgba(255, 165, 107, 0.06);
 }
 
 .submit-btn {
@@ -2312,7 +2312,7 @@ button {
     justify-content: space-between;
     gap: 1rem;
     padding: 1.1rem 1.4rem;
-    background: rgba(255, 255, 255, 0.03);
+    background: rgba(21, 18, 15, 0.03);
     border: 1px solid var(--border);
     border-radius: 16px;
     margin-top: 1.5rem;
@@ -2322,8 +2322,8 @@ button {
 }
 
 .book-call-strip:hover {
-    border-color: rgba(37, 99, 235, 0.4);
-    box-shadow: 0 4px 20px rgba(0, 0, 0, 0.25);
+    border-color: rgba(255, 165, 107, 0.4);
+    box-shadow: 0 4px 20px rgba(21, 18, 15, 0.06);
 }
 
 .bcs-left {
@@ -2335,7 +2335,7 @@ button {
 .bcs-icon {
     width: 40px;
     height: 40px;
-    background: rgba(37, 99, 235, 0.12);
+    background: rgba(255, 165, 107, 0.12);
     border-radius: 10px;
     display: flex;
     align-items: center;
@@ -2632,7 +2632,7 @@ button {
     width: 8px;
     height: 8px;
     border-radius: 50%;
-    background: rgba(255, 255, 255, 0.35);
+    background: rgba(21, 18, 15, 0.35);
     cursor: pointer;
     transition: background 0.3s, transform 0.3s;
 }
@@ -2659,15 +2659,15 @@ button {
     align-items: center;
     position: relative;
     overflow: hidden;
-    box-shadow: 0 24px 64px rgba(0, 0, 0, 0.45);
+    box-shadow: 0 24px 64px rgba(21, 18, 15, 0.11);
     backdrop-filter: blur(20px);
     -webkit-backdrop-filter: blur(20px);
     transition: border-color 0.3s, box-shadow 0.3s;
 }
 
 .cv-card:hover {
-    border-color: rgba(37, 99, 235, 0.4);
-    box-shadow: 0 30px 80px rgba(0, 0, 0, 0.55);
+    border-color: rgba(255, 165, 107, 0.4);
+    box-shadow: 0 30px 80px rgba(21, 18, 15, 0.14);
 }
 
 .cv-card::before {
@@ -2697,12 +2697,12 @@ button {
     align-items: center;
     gap: 7px;
     padding: 0.4rem 0.95rem;
-    background: rgba(37, 99, 235, 0.12);
-    border: 1px solid rgba(37, 99, 235, 0.3);
+    background: rgba(255, 165, 107, 0.12);
+    border: 1px solid rgba(255, 165, 107, 0.3);
     border-radius: 999px;
     font-size: 0.8rem;
     font-weight: 600;
-    color: #ffffff;
+    color: #15120f;
     width: fit-content;
 }
 
@@ -2752,8 +2752,8 @@ button {
 }
 
 .cv-action-card {
-    background: rgba(255, 255, 255, 0.03);
-    border: 1px solid rgba(255, 255, 255, 0.09);
+    background: rgba(21, 18, 15, 0.03);
+    border: 1px solid rgba(21, 18, 15, 0.09);
     border-radius: 20px;
     padding: 2.25rem 2rem;
     display: flex;
@@ -2762,12 +2762,12 @@ button {
     text-align: center;
     gap: 1.4rem;
     position: relative;
-    box-shadow: inset 0 1px 0 rgba(255, 255, 255, 0.08);
+    box-shadow: inset 0 1px 0 rgba(21, 18, 15, 0.08);
     transition: transform 0.3s var(--ease), border-color 0.3s;
 }
 
 .cv-action-card:hover {
-    border-color: rgba(37, 99, 235, 0.4);
+    border-color: rgba(255, 165, 107, 0.4);
     transform: translateY(-3px);
 }
 
@@ -2776,14 +2776,14 @@ button {
     width: 78px;
     height: 78px;
     border-radius: 22px;
-    background: rgba(37, 99, 235, 0.12);
-    border: 1.5px solid rgba(37, 99, 235, 0.35);
+    background: rgba(255, 165, 107, 0.12);
+    border: 1.5px solid rgba(255, 165, 107, 0.35);
     display: flex;
     align-items: center;
     justify-content: center;
     font-size: 2.5rem;
     color: var(--primary-light);
-    box-shadow: 0 8px 24px rgba(0, 0, 0, 0.3);
+    box-shadow: 0 8px 24px rgba(21, 18, 15, 0.07);
 }
 
 .cv-format-pill {
@@ -2791,13 +2791,13 @@ button {
     bottom: -6px;
     right: -6px;
     background: var(--primary);
-    color: white;
+    color: #15120f;
     font-size: 0.65rem;
     font-weight: 800;
     padding: 2px 7px;
     border-radius: 6px;
     letter-spacing: 0.06em;
-    box-shadow: 0 2px 8px rgba(37, 99, 235, 0.4);
+    box-shadow: 0 2px 8px rgba(255, 165, 107, 0.4);
 }
 
 .cv-file-details {
@@ -2847,15 +2847,15 @@ button {
     font-size: 0.9rem;
     font-weight: 600;
     color: var(--text-2);
-    background: rgba(255, 255, 255, 0.03);
+    background: rgba(21, 18, 15, 0.03);
     border: 1px solid var(--border);
     transition: all 0.25s;
 }
 
 .cv-preview-btn:hover {
     color: var(--purple-2);
-    border-color: rgba(139, 92, 246, 0.35);
-    background: rgba(139, 92, 246, 0.08);
+    border-color: rgba(255, 165, 107, 0.35);
+    background: rgba(255, 165, 107, 0.08);
 }
 
 .cv-verified {
@@ -2877,4 +2877,4 @@ button {
         padding: 2.25rem 1.75rem;
         gap: 2.5rem;
     }
-}
+}

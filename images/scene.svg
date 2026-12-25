@@ -1,0 +1,35 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 400 400">
+  <rect width="400" height="400" fill="#15120f"/>
+  <!-- moon, shaped like the O -->
+  <circle cx="292" cy="104" r="40" fill="none" stroke="#ffa56b" stroke-width="19"/>
+  <g fill="#ffe8d9"><circle cx="92" cy="86" r="3"/><circle cx="150" cy="52" r="2.5"/><circle cx="212" cy="66" r="2"/><circle cx="58" cy="150" r="2"/><circle cx="352" cy="176" r="2.5"/><circle cx="222" cy="24" r="2.5"/></g>
+  <!-- rock with the flag -->
+  <path d="M-10 300C22 292 30 236 62 218C84 206 112 210 130 224C158 246 168 292 214 300Z" fill="#ffcba8"/>
+  <path d="M66 240q9 20 2 42M98 232q9 24 2 50M130 246q8 18 2 36" fill="none" stroke="#15120f" stroke-width="4" stroke-linecap="round"/>
+  <path d="M92 212V138" stroke="#fff" stroke-width="5" stroke-linecap="round"/>
+  <path d="M92 138H38L49 153L38 168H92Z" fill="#ffa56b"/>
+  <!-- bridge -->
+  <g fill="none" stroke="#ffe8d9" stroke-linecap="round">
+    <path d="M226 292Q262 278 284 208Q320 296 356 208Q372 268 410 286" stroke-width="4"/>
+    <path d="M250 292V270M267 292V244M302 292V246M320 292V253M338 292V246M373 292V251M390 292V275" stroke-width="2.5"/>
+    <path d="M284 200V336M356 200V336" stroke-width="9"/>
+    <path d="M200 295H410" stroke-width="8"/>
+  </g>
+  <!-- water and ground -->
+  <path d="M-10 318H410V410H-10Z" fill="#3a2a24"/>
+  <path d="M244 342h34M312 352h46M262 370h30M44 346h36M84 370h28" stroke="#ffa56b" stroke-width="5" stroke-linecap="round"/>
+  <!-- phone -->
+  <g transform="rotate(-7 190 262)">
+    <rect x="126" y="128" width="132" height="262" rx="24" fill="#000000"/>
+    <rect x="134" y="136" width="116" height="246" rx="17" fill="#ffffff"/>
+    <rect x="172" y="144" width="40" height="9" rx="4.5" fill="#000000"/>
+    <rect x="144" y="166" width="96" height="84" rx="13" fill="#ffa56b"/>
+    <g fill="none" stroke="#15120f" stroke-width="6" stroke-linecap="round" stroke-linejoin="round"><path d="M182 226V190L202 226V190M173 203H211M173 213H211"/></g>
+    <rect x="144" y="262" width="44" height="44" rx="11" fill="#ffe8d9"/>
+    <rect x="196" y="262" width="44" height="44" rx="11" fill="#15120f"/>
+    <path d="M157 284h18m-7-7l7 7l-7 7" fill="none" stroke="#15120f" stroke-width="4.5" stroke-linecap="round" stroke-linejoin="round"/>
+    <path d="M209 290v-9M218 290v-16M227 290v-12" stroke="#ffa56b" stroke-width="5" stroke-linecap="round"/>
+    <rect x="144" y="318" width="96" height="9" rx="4.5" fill="#ffe8d9"/>
+    <rect x="144" y="334" width="66" height="9" rx="4.5" fill="#ffe8d9"/>
+  </g>
+</svg>
