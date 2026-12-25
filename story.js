@@ -16,8 +16,6 @@
 
     const ORANGE = '#ffa56b', INK = '#15120f', PEACH = '#ffe8d9', CORAL = '#ffcba8', WHITE = '#ffffff';
 
-    root.classList.add('js-story');
-
     /* ---------- small maths ---------- */
     const clamp = (v, a = 0, b = 1) => Math.min(b, Math.max(a, v));
     const mix = (a, b, k) => a + (b - a) * k;
@@ -332,6 +330,9 @@
 
     reset();
     document.fonts.ready.then(reset);
+    // Reveal the story once the fonts are in, or after a second on a slow line
+    Promise.race([document.fonts.ready, new Promise(r => setTimeout(r, 1000))])
+        .then(() => root.classList.remove('story-wait'));
     [scene, ...pics].forEach(p => p.addEventListener('load', reset));
     addEventListener('load', reset);
     addEventListener('resize', reset);

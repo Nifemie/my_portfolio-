@@ -4,6 +4,11 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <!-- Runs before anything is drawn, so the plain page never flashes up before the story -->
+    <script>
+        document.documentElement.classList.add('js-story', 'story-wait');
+        document.documentElement.dataset.tone = 'light';
+    </script>
     <title>Tosin Olowu — NACOS President, University of Ibadan | Flutter Developer</title>
     <meta name="description"
         content="Tosin Olowu is the 2026/2027 NACOS President, Faculty of Computing, University of Ibadan, and a Flutter developer building mobile apps for Android and iOS.">
@@ -407,7 +412,8 @@
     <script src="https://assets.calendly.com/assets/external/widget.js" type="text/javascript" async></script>
 
     <script src="script.js"></script>
-    <script src="story.js"></script>
+    <script src="story.js"
+        onerror="document.documentElement.classList.remove('js-story', 'story-wait'); delete document.documentElement.dataset.tone"></script>
 </body>
 
 </html>

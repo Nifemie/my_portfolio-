@@ -63,6 +63,15 @@ body {
     position: absolute;
 }
 
+/* Until story.js and the fonts are ready, show only the opening colour */
+.story-wait .stage {
+    background: var(--primary);
+}
+
+.story-wait .stage * {
+    visibility: hidden !important;
+}
+
 .stage h2,
 .name,
 .intro {
